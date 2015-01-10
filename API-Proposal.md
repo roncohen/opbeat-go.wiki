@@ -1,20 +1,11 @@
-`New(*Config) *Client`
-
+### `Client`
 
 `DefaultClient`
 
-Reads from ENV and is automatically created on first time use
+`New(*Config) *Client`
 
-- CaptureError, CaptureMessage (propagates to DefaultClient.X)
+`(client *Client) CaptureError`
 
-- (*Client) Handler(http.Handler) http.Handler
+`(client *Client) CaptureMessage`
 
-Yep.
-
-- (*Client) CaptureError(err error) error
-
-Should return the response from Opbeat as well?
-
-- (*Client) CaptureMessage(msg string) error
-
-Same as the other capture method.
+`(client *Client) Handler`
