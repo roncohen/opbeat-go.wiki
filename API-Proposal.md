@@ -1,8 +1,7 @@
-- New(*Config) *Client
+`New(*Config) *Client`
 
-Pretty straightforward?
 
-- DefaultClient
+`DefaultClient`
 
 Reads from ENV and is automatically created on first time use
 
